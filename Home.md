@@ -1,4 +1,4 @@
-Welcome to the mypage wiki!
+[Yoga ](https://wellhealthyogatips.blogspot.com/2024/06/yoga-for-weight-loss.html?m=1)Welcome to the mypage wiki!
 # Yoga For Weight Loss 
 Yoga for Weight Loss: A Holistic Approach to Shedding Pounds
 
